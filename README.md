@@ -15,7 +15,7 @@ cli_help: |
     - title: (string) The title of the slide, which will be displayed in an H1 tag.
     - oshea_plugin: (string) Should be set to "d3-histogram-slide" to invoke this plugin.
 
-  Configuration Notes (d3-histogram-slide.config.yaml):
+  Configuration Notes (default.yaml):
     - css_files: Point to your custom CSS.
     - pdf_options: Adjust page size, margins, etc.
     - math: Enable or disable KaTeX math rendering (e.g., `enabled: true`).

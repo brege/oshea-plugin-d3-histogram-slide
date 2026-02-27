@@ -1,6 +1,6 @@
 ---
 title: "D3 Histogram and Blackbody Radiation"
-oshea_plugin: "d3-histogram-slide" 
+oshea_plugin: "./default.yaml" 
 ---
 
 # D3.js Histogram & Blackbody Radiation Equation
